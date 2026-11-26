@@ -6,7 +6,7 @@ library(this.path)
 library(tidyverse)
 library(haven)
 
-datadir=paste0(this.dir(), "/../../Data/")
+datadir=paste0(this.dir(), "Data/")
 
 #read in demographics data with "haven" package for .xpt file
 demo <- read_xpt(file = paste0(datadir, "original/DEMO_D.xpt"))

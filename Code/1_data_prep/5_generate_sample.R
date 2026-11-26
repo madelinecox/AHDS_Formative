@@ -2,7 +2,7 @@
 
 library(this.path)
 
-datadir=paste0(this.dir(), "/../../Data/")
+datadir=paste0(this.dir(), "Data/")
 
 # read in the acceleromter ids and survey data
 accel_IDs <- read.table(paste0(datadir, 'derived/accel/accel_IDs.txt'), header=FALSE, col.names='PID')

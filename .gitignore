@@ -1,5 +1,11 @@
 # Ignore the contents of the data directory
-/data/
+/Data/
+
+#ignore the logs
+/logs/
+
+#Snakefile metadata
+.snakemake/
 
 # Temporary and backup files
 *.tmp
