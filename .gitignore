@@ -3,6 +3,7 @@
 
 #ignore the logs
 /logs/
+/slurm_logs/
 
 #Snakefile metadata
 .snakemake/

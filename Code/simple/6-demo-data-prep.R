@@ -4,7 +4,7 @@ library(tidyverse)
 library(haven)
 
 # Read in demographic data from SAS file
-demo_data <- read_xpt("Data/original/DEMO_D.XPT")
+demo_data <- read_xpt("Data/original/DEMO_D.xpt")
 
 #View(demo_data)
 

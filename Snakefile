@@ -110,7 +110,7 @@ rule make_sample:
 
 rule merge_data:
     input:
-        demo = "Data/original/DEMO_D.XPT",
+        demo = "Data/original/DEMO_D.xpt",
         bmx = "Data/original/BMX_D.csv",
         sample = "Data/derived/sample.csv",
         script = "Code/simple/6-demo-data-prep.R"
