@@ -1,12 +1,12 @@
 # -*- mode: snakemake -*-
-#import glob
-#import re
+import glob
+import re
 
 #to track all files
-#accel_files = glob.glob("Data/original/accel/accel-*.txt")
-#ACC_PID = [int(re.search(r"accel-(\d+)\.txt", f).group(1)) for f in accel_files]
+accel_files = glob.glob("Data/original/accel/accel-*.txt")
+ACC_PID = [int(re.search(r"accel-(\d+)\.txt", f).group(1)) for f in accel_files]
 
-ACC_PID = [31128, 31129, 31131, 31132, 31133, 31134, 31137]
+#ACC_PID = [31128, 31129, 31131, 31132, 31133, 31134, 31137]
 
 rule all:
     "The default rule"

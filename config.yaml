@@ -1,3 +1,11 @@
+#each rule is submitted as a separate slurm job 
+#(unless wildcards used in which cas, a single rule can generate multiple SLURM jobs
+#so each rule receives its own slurm allocation, whether independent or not of other rules
+#cpus-per-task=1 allocates one CPU to each job 
+#to run independent rules in parallel, increase jobs
+
+#increasing cpus-per-tasks allows parallelisation within an individual job (rule) provided its script supports it
+
 cluster-cancel: scancel %j
 cluster:
   sbatch
@@ -8,15 +16,16 @@ cluster:
     --cpus-per-task={resources.cpus_per_task}
     --time={resources.time}
     --mem={resources.mem_mb}
+    --output=slurm_logs/%j.out
 default-resources:
   - slurm_partition=teach_cpu
   - slurm_account=sscm040064
   - mem_mb=1000
-  - time="00:30:00"
+  - time="00:10:00"
   - ntasks=1 #or can do n_tasks_per_node=1
   - nodes=1
   - cpus_per_task=1
-jobs: 4
+jobs: 2 #total number of active SLURM jobs at any one time (translates to number parallel jobs)
 printshellcmds: True
 scheduler: greedy
 use-conda: True
