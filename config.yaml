@@ -1,5 +1,5 @@
 #each rule is submitted as a separate slurm job 
-#(unless wildcards used in which cas, a single rule can generate multiple SLURM jobs
+#(unless wildcards used in which case, a single rule can generate multiple SLURM jobs
 #so each rule receives its own slurm allocation, whether independent or not of other rules
 #cpus-per-task=1 allocates one CPU to each job 
 #to run independent rules in parallel, increase jobs
